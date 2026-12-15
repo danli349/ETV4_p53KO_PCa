@@ -1,0 +1,58 @@
+[
+  {
+    "name": "cbCurated.json",
+    "label": "Cell Browser curated markers",
+    "species": "any",
+    "dbUrl": null,
+    "paperUrl": null,
+    "md5": "f614bc990b"
+  },
+  {
+    "name": "cellMarker2.0_human.json",
+    "label": "CellMarker 2.0 (Human)",
+    "species": "human",
+    "dbUrl": "http://bio-bigdata.hrbmu.edu.cn/CellMarker/",
+    "paperUrl": "https://doi.org/10.1093/nar/gkac947",
+    "md5": "09b0af5ff5"
+  },
+  {
+    "name": "cellMarker2.0_mouse.json",
+    "label": "CellMarker 2.0 (Mouse)",
+    "species": "mouse",
+    "dbUrl": "http://bio-bigdata.hrbmu.edu.cn/CellMarker/",
+    "paperUrl": "https://doi.org/10.1093/nar/gkac947",
+    "md5": "3d23315337"
+  },
+  {
+    "name": "panglaoDb_human.json",
+    "label": "PanglaoDB (Human)",
+    "species": "human",
+    "dbUrl": "https://panglaodb.se/",
+    "paperUrl": "https://doi.org/10.1093/database/baz046",
+    "md5": "fbc1480599"
+  },
+  {
+    "name": "panglaoDb_mouse.json",
+    "label": "PanglaoDB (Mouse)",
+    "species": "mouse",
+    "dbUrl": "https://panglaodb.se/",
+    "paperUrl": "https://doi.org/10.1093/database/baz046",
+    "md5": "0162a92f06"
+  },
+  {
+    "name": "singleCellBase_human.json",
+    "label": "singleCellBase (Human)",
+    "species": "human",
+    "dbUrl": "http://cloud.capitalbiotech.com/SingleCellBase/",
+    "paperUrl": "https://doi.org/10.1186/s40364-023-00523-3",
+    "md5": "0745d16b65"
+  },
+  {
+    "name": "singleCellBase_mouse.json",
+    "label": "singleCellBase (Mouse)",
+    "species": "mouse",
+    "dbUrl": "http://cloud.capitalbiotech.com/SingleCellBase/",
+    "paperUrl": "https://doi.org/10.1186/s40364-023-00523-3",
+    "md5": "fee6afc1ea"
+  }
+]

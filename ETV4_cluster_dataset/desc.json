@@ -1,0 +1,6 @@
+{
+  "coordFiles": [
+    "UMAP.coords.tsv.gz"
+  ],
+  "matrixFile": "ETV4_interactive_portal/ETV4_cluster_dataset/exprMatrix.tsv.gz"
+}

@@ -1,0 +1,606 @@
+{
+  "fileVersions": {
+    "inMeta": {
+      "fname": "/mnt/d/R/seurat/ETV4-12/cb_workspace/cellbrowser_raw_data/meta.tsv",
+      "md5": "d1bef61639",
+      "size": 2679311,
+      "mtime": "2026-12-15 14:19:27"
+    },
+    "colors:CellType": {
+      "fname": "/mnt/d/R/seurat/ETV4-12/cb_workspace/cellbrowser_raw_data/cellbrowser_raw_data/CellType_colors.tsv",
+      "md5": "cc2d87d80c",
+      "size": 445,
+      "mtime": "2026-12-14 23:02:23"
+    },
+    "outMeta": {
+      "fname": "ETV4_interactive_portal/ETV4_cluster_dataset/meta.tsv",
+      "md5": "d1bef61639",
+      "size": 2679311,
+      "mtime": "2026-12-15 14:19:28"
+    },
+    "inMatrix": {
+      "fname": "/mnt/d/R/seurat/ETV4-12/cb_workspace/cellbrowser_raw_data/exprMatrix.tsv.gz",
+      "md5": "923b7ca643",
+      "size": 511821835,
+      "mtime": "2026-12-15 14:13:32"
+    },
+    "exprMatrix": {
+      "fname": "ETV4_interactive_portal/ETV4_cluster_dataset/exprMatrix.json",
+      "md5": "e8ed46ba8e",
+      "size": 577103,
+      "mtime": "2026-12-15 14:21:58"
+    },
+    "outMatrix": {
+      "fname": "ETV4_interactive_portal/ETV4_cluster_dataset/exprMatrix.tsv.gz",
+      "md5": "923b7ca643",
+      "size": 511821835,
+      "mtime": "2026-12-15 14:19:34"
+    },
+    "conf": {
+      "fname": "/mnt/d/R/seurat/ETV4-12/cb_workspace/cellbrowser_raw_data/cellbrowser.conf",
+      "md5": "28ab141a1c",
+      "size": 1091,
+      "mtime": "2026-12-15 14:19:27"
+    }
+  },
+  "sampleCount": 48459,
+  "matrixWasFiltered": false,
+  "metaFields": [
+    {
+      "name": "cellId",
+      "label": "cellId",
+      "type": "uniqueString",
+      "maxSize": 18,
+      "diffValCount": 48459,
+      "md5": "64ac4a57fb"
+    },
+    {
+      "name": "CellType",
+      "label": "CellType",
+      "type": "enum",
+      "colors": [
+        "66cdaa",
+        "0054b4",
+        "966fd6",
+        "aec6cf",
+        "ff0000",
+        "ffb347",
+        "e5aa70",
+        "6f9dab",
+        "cc99a2",
+        "03c03c",
+        "24F4FF",
+        "db7093",
+        "5a5a97",
+        "caae6b",
+        "ffff00",
+        "ba4747",
+        "e5aa70",
+        "555f6d",
+        "5b5da7",
+        "ffc0cb",
+        "557100"
+      ],
+      "valCounts": [
+        [
+          "Basal_1",
+          8161
+        ],
+        [
+          "Mesenchymal_1",
+          5661
+        ],
+        [
+          "Basal_2",
+          5569
+        ],
+        [
+          "Mesenchymal_2",
+          4278
+        ],
+        [
+          "ETV4_tumor",
+          3204
+        ],
+        [
+          "Luminal_2",
+          2951
+        ],
+        [
+          "M1_Macrophages",
+          2413
+        ],
+        [
+          "Seminal_Vesicle_Secretory",
+          2266
+        ],
+        [
+          "Luminal_1",
+          2203
+        ],
+        [
+          "Mesenchymal_3",
+          2140
+        ],
+        [
+          "T_cells",
+          1714
+        ],
+        [
+          "MDSC_Macrophages",
+          1524
+        ],
+        [
+          "Endothelial",
+          1511
+        ],
+        [
+          "NKT_cell",
+          1088
+        ],
+        [
+          "Dendritic_cells",
+          1013
+        ],
+        [
+          "Basal_3",
+          932
+        ],
+        [
+          "Luminal_3",
+          766
+        ],
+        [
+          "Smooth_Muscle",
+          499
+        ],
+        [
+          "M2_Macrophages",
+          307
+        ],
+        [
+          "Nerve_cells",
+          171
+        ],
+        [
+          "Seminal_Vesicle_Ductal",
+          88
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 21,
+      "md5": "06b2ffc916"
+    },
+    {
+      "name": "samples",
+      "label": "samples",
+      "type": "enum",
+      "valCounts": [
+        [
+          "EWT_4months",
+          7815
+        ],
+        [
+          "E4Ap53_4months",
+          6989
+        ],
+        [
+          "E4A_2weeks",
+          6520
+        ],
+        [
+          "EWT_2weeks",
+          6151
+        ],
+        [
+          "E4A_4months",
+          5980
+        ],
+        [
+          "E4Ap53_2weeks",
+          5764
+        ],
+        [
+          "TY_4months",
+          4812
+        ],
+        [
+          "TY_2weeks",
+          4428
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 8,
+      "md5": "7c4cea1e14"
+    },
+    {
+      "name": "replicate",
+      "label": "replicate",
+      "type": "enum",
+      "valCounts": [
+        [
+          "E4A_2weeks_3",
+          2913
+        ],
+        [
+          "E4Ap53_4months_3",
+          2829
+        ],
+        [
+          "EWT_4months_2",
+          2770
+        ],
+        [
+          "EWT_4months_1",
+          2729
+        ],
+        [
+          "EWT_2weeks_1",
+          2659
+        ],
+        [
+          "EWT_2weeks_2",
+          2541
+        ],
+        [
+          "E4A_4months_2",
+          2456
+        ],
+        [
+          "E4Ap53_2weeks_3",
+          2434
+        ],
+        [
+          "EWT_4months_3",
+          2316
+        ],
+        [
+          "E4A_2weeks_2",
+          2316
+        ],
+        [
+          "E4A_4months_1",
+          2206
+        ],
+        [
+          "E4Ap53_4months_1",
+          2086
+        ],
+        [
+          "E4Ap53_4months_2",
+          2074
+        ],
+        [
+          "TY_4months_2",
+          1890
+        ],
+        [
+          "E4Ap53_2weeks_1",
+          1766
+        ],
+        [
+          "TY_4months_3",
+          1713
+        ],
+        [
+          "E4Ap53_2weeks_2",
+          1564
+        ],
+        [
+          "TY_2weeks_1",
+          1556
+        ],
+        [
+          "TY_2weeks_2",
+          1503
+        ],
+        [
+          "TY_2weeks_3",
+          1369
+        ],
+        [
+          "E4A_4months_3",
+          1318
+        ],
+        [
+          "E4A_2weeks_1",
+          1291
+        ],
+        [
+          "TY_4months_1",
+          1209
+        ],
+        [
+          "EWT_2weeks_3",
+          951
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 24,
+      "md5": "7f9c17ed76"
+    }
+  ],
+  "matrixArrType": "Float32",
+  "labelField": "CellType",
+  "coords": [
+    {
+      "name": "coords_0",
+      "shortLabel": "UMAP",
+      "md5": "87bbb0fb39",
+      "gzip": true,
+      "minX": -17.651445,
+      "maxX": 8.38721,
+      "minY": -10.180505,
+      "maxY": 18.061728,
+      "type": "Float32",
+      "textFname": "UMAP.coords.tsv.gz",
+      "labelMd5": "d41d8cd98f"
+    }
+  ],
+  "hasFiles": [
+    "datasetDesc"
+  ],
+  "topMarkers": {
+    "Luminal_1": [
+      "Tgm4",
+      "9530053A07Rik",
+      "Pbsn",
+      "Gm5615",
+      "Prdx6"
+    ],
+    "Luminal_2": [
+      "Krt19",
+      "Krt18",
+      "Spint2",
+      "Cystm1",
+      "Krt8"
+    ],
+    "Luminal_3": [
+      "Cd24a",
+      "Cldn7",
+      "Ly6e",
+      "Cystm1",
+      "Clcn5"
+    ],
+    "ETV4_tumor": [
+      "Cd24a",
+      "Spint2",
+      "EGFP3UTR",
+      "Cystm1",
+      "Smagp"
+    ],
+    "Basal_1": [
+      "Krt15",
+      "Fxyd3",
+      "Hspb1",
+      "Apoe",
+      "Cbr2"
+    ],
+    "Basal_2": [
+      "Sfn",
+      "Krt15",
+      "Lgals7",
+      "Fxyd3",
+      "Tnfrsf12a"
+    ],
+    "Basal_3": [
+      "Apoe",
+      "Tmem176b",
+      "Fxyd3",
+      "Klf6",
+      "Actg1"
+    ],
+    "Mesenchymal_1": [
+      "Bgn",
+      "Lgals1",
+      "Nbl1",
+      "Igfbp7",
+      "Ifitm1"
+    ],
+    "Mesenchymal_2": [
+      "Dcn",
+      "Serping1",
+      "Timp2",
+      "Gsn",
+      "Igfbp6"
+    ],
+    "Mesenchymal_3": [
+      "Gsn",
+      "Lgals1",
+      "Dcn",
+      "Igfbp7",
+      "Bgn"
+    ],
+    "Smooth_Muscle": [
+      "Igfbp7",
+      "Cald1",
+      "Gm13889",
+      "Sparcl1",
+      "Sparc"
+    ],
+    "Endothelial": [
+      "Pecam1",
+      "Tm4sf1",
+      "Ifitm3",
+      "Emcn",
+      "Egfl7"
+    ],
+    "Nerve_cells": [
+      "Sparc",
+      "Prnp",
+      "Fxyd1",
+      "Plp1",
+      "Dbi"
+    ],
+    "M1_Macrophages": [
+      "C1qb",
+      "C1qa",
+      "C1qc",
+      "Cd74",
+      "Fcer1g"
+    ],
+    "M2_Macrophages": [
+      "C1qa",
+      "C1qc",
+      "Lyz2",
+      "C1qb",
+      "Selenop"
+    ],
+    "MDSC_Macrophages": [
+      "Fcer1g",
+      "Tyrobp",
+      "Lyz2",
+      "Ftl1",
+      "Ctss"
+    ],
+    "Dendritic_cells": [
+      "Cd74",
+      "H2-Aa",
+      "H2-Ab1",
+      "Srgn",
+      "Cd52"
+    ],
+    "T_cells": [
+      "Tmsb10",
+      "H2-K1",
+      "B2m",
+      "H2-D1",
+      "Cd52"
+    ],
+    "NKT_cell": [
+      "Tmsb10",
+      "Srgn",
+      "H2-D1",
+      "Vps37b",
+      "B2m"
+    ],
+    "Seminal_Vesicle_Secretory": [
+      "Pate4",
+      "Svs5",
+      "Cdo1",
+      "Cd52",
+      "Serpine2"
+    ],
+    "Seminal_Vesicle_Ductal": [
+      "Cd52",
+      "Crisp1",
+      "Spink8",
+      "Wfdc15b",
+      "Serpina1f"
+    ]
+  },
+  "markers": [
+    {
+      "name": "markers_0",
+      "shortLabel": "Cluster Markers",
+      "clusterList": [
+        "Luminal_1",
+        "Luminal_2",
+        "Luminal_3",
+        "ETV4_tumor",
+        "Basal_1",
+        "Basal_2",
+        "Basal_3",
+        "Mesenchymal_1",
+        "Mesenchymal_2",
+        "Mesenchymal_3",
+        "Smooth_Muscle",
+        "Endothelial",
+        "Nerve_cells",
+        "M1_Macrophages",
+        "M2_Macrophages",
+        "MDSC_Macrophages",
+        "Dendritic_cells",
+        "T_cells",
+        "NKT_cell",
+        "Seminal_Vesicle_Secretory",
+        "Seminal_Vesicle_Ductal"
+      ]
+    }
+  ],
+  "quickGenes": [
+    [
+      "Tgm4",
+      "Luminal_1"
+    ],
+    [
+      "Krt19",
+      "Luminal_2"
+    ],
+    [
+      "Cd24a",
+      "Luminal_3, ETV4_tumor"
+    ],
+    [
+      "Krt15",
+      "Basal_1"
+    ],
+    [
+      "Sfn",
+      "Basal_2"
+    ],
+    [
+      "Apoe",
+      "Basal_3"
+    ],
+    [
+      "Bgn",
+      "Mesenchymal_1"
+    ],
+    [
+      "Dcn",
+      "Mesenchymal_2"
+    ],
+    [
+      "Gsn",
+      "Mesenchymal_3"
+    ],
+    [
+      "Igfbp7",
+      "Smooth_Muscle"
+    ],
+    [
+      "Pecam1",
+      "Endothelial"
+    ],
+    [
+      "Sparc",
+      "Nerve_cells"
+    ],
+    [
+      "C1qb",
+      "M1_Macrophages"
+    ],
+    [
+      "C1qa",
+      "M2_Macrophages"
+    ],
+    [
+      "Fcer1g",
+      "MDSC_Macrophages"
+    ],
+    [
+      "Cd74",
+      "Dendritic_cells"
+    ],
+    [
+      "Tmsb10",
+      "T_cells, NKT_cell"
+    ],
+    [
+      "Pate4",
+      "Seminal_Vesicle_Secretory"
+    ],
+    [
+      "Cd52",
+      "Seminal_Vesicle_Ductal"
+    ]
+  ],
+  "shortLabel": "ETV4_cluster_dataset",
+  "defColorField": "CellType",
+  "dotplotCache": "dotplotCache.json",
+  "name": "ETV4_cluster_dataset",
+  "firstBuildTime": "2026-12-15T09:22:03.574647",
+  "lastBuildTime": "2026-12-15T09:22:03.574658",
+  "md5": "4a4c8a233f"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "ETV4_cluster_dataset",
+  "shortLabel": "ETV4_cluster_dataset",
+  "exprMatrix": "exprMatrix.tsv.gz",
+  "meta": "meta.tsv",
+  "geneIdType": "auto",
+  "defColorField": "CellType",
+  "labelField": "CellType",
+  "enumFields": [
+    "CellType"
+  ],
+  "coords": [
+    {
+      "file": "/mnt/d/R/seurat/ETV4-12/cb_workspace/cellbrowser_raw_data/umap_coords.tsv",
+      "shortLabel": "UMAP"
+    }
+  ],
+  "markers": [
+    {
+      "file": "/mnt/d/R/seurat/ETV4-12/cb_workspace/cellbrowser_raw_data/markers.tsv",
+      "shortLabel": "Cluster Markers"
+    }
+  ],
+  "quickGenesFile": "quickGenes.tsv",
+  "colors": {
+    "batch": "cellbrowser_raw_data/batch_colors.tsv",
+    "CellType": "cellbrowser_raw_data/CellType_colors.tsv"
+  },
+  "inDir": "cellbrowser_raw_data"
+}
